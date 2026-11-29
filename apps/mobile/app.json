@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "AEGIS",
+    "slug": "aegis-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "aegis",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
