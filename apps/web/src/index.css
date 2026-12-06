@@ -1,0 +1,49 @@
+:root {
+  --aegis-navy: #0c2431;
+  --aegis-navy-card: #163747;
+  --aegis-teal: #0f6d70;
+  --aegis-teal-hover: #0c595b;
+  --aegis-teal-tint: #e5f1f0;
+  --aegis-ink: #14262e;
+  --aegis-muted: #65757c;
+  --aegis-slate-body: #3d5058;
+  --aegis-panel-muted: #9fb4bd;
+  --aegis-panel-body: #b3c4cb;
+  --aegis-border: #dce3e5;
+  --aegis-segmented-bg: #e7ecec;
+  --aegis-info-bg: #e7f1f6;
+  --aegis-success-bg: #e7f4ed;
+  --aegis-success-ink: #247356;
+  --aegis-error-bg: #fdecec;
+  --aegis-error-border: #f5c2c0;
+  --aegis-error-ink: #b42318;
+  --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--aegis-ink);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input {
+  font-family: inherit;
+}

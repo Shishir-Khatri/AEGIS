@@ -1,0 +1,12 @@
+{
+  "name": "aegis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AEGIS Emergency Response & Incident Management System",
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "web": "npm --prefix apps/web run dev",
+    "mobile": "npm --prefix apps/mobile start",
+    "ml": "cd ml-service && .venv/bin/uvicorn app.main:app --reload --port 8000"
+  }
+}
